@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>MinewBeaconAdmin Android Software Development Kit Guide | SDK &amp; API</title>
+    <meta name="generator" content="VuePress 1.9.10">
+    
+    <meta name="description" content="SDKs and APIs for MBeacon, BeaconPlus, MSensor, etc.">
+    
+    <link rel="preload" href="/assets/css/0.styles.555ca2ff.css" as="style"><link rel="preload" href="/assets/js/app.0263c288.js" as="script"><link rel="preload" href="/assets/js/2.31f2ce87.js" as="script"><link rel="preload" href="/assets/js/1.a9521bca.js" as="script"><link rel="preload" href="/assets/js/51.b4ae9067.js" as="script"><link rel="prefetch" href="/assets/js/100.75f2e170.js"><link rel="prefetch" href="/assets/js/101.995cdfd7.js"><link rel="prefetch" href="/assets/js/102.42e26e49.js"><link rel="prefetch" href="/assets/js/103.f3b27cf4.js"><link rel="prefetch" href="/assets/js/104.68059b3e.js"><link rel="prefetch" href="/assets/js/105.8cc4ecfe.js"><link rel="prefetch" href="/assets/js/106.0cacb29d.js"><link rel="prefetch" href="/assets/js/107.269b0ad1.js"><link rel="prefetch" href="/assets/js/108.dc6a135d.js"><link rel="prefetch" href="/assets/js/109.593ce08e.js"><link rel="prefetch" href="/assets/js/11.b61f3949.js"><link rel="prefetch" href="/assets/js/110.ba1c1c84.js"><link rel="prefetch" href="/assets/js/111.22850f15.js"><link rel="prefetch" href="/assets/js/112.099a011c.js"><link rel="prefetch" href="/assets/js/113.4addb8fb.js"><link rel="prefetch" href="/assets/js/114.aea779f1.js"><link rel="prefetch" href="/assets/js/115.2bb018a5.js"><link rel="prefetch" href="/assets/js/116.60a56c66.js"><link rel="prefetch" href="/assets/js/117.b98e32b1.js"><link rel="prefetch" href="/assets/js/118.8fb8e49a.js"><link rel="prefetch" href="/assets/js/119.a26246c5.js"><link rel="prefetch" href="/assets/js/12.19e2c148.js"><link rel="prefetch" href="/assets/js/120.b98a01b5.js"><link rel="prefetch" href="/assets/js/121.d14c0c4e.js"><link rel="prefetch" href="/assets/js/122.788347a7.js"><link rel="prefetch" href="/assets/js/123.15ee32d4.js"><link rel="prefetch" href="/assets/js/124.a27de870.js"><link rel="prefetch" href="/assets/js/125.55ed63c2.js"><link rel="prefetch" href="/assets/js/126.ef2de73e.js"><link rel="prefetch" href="/assets/js/127.dd5db01d.js"><link rel="prefetch" href="/assets/js/128.bfde3d56.js"><link rel="prefetch" href="/assets/js/129.61cfe4e4.js"><link rel="prefetch" href="/assets/js/13.bf35e539.js"><link rel="prefetch" href="/assets/js/130.774dbc9f.js"><link rel="prefetch" href="/assets/js/131.c81ce7c8.js"><link rel="prefetch" href="/assets/js/132.898eeb33.js"><link rel="prefetch" href="/assets/js/133.2b7c7af8.js"><link rel="prefetch" href="/assets/js/134.258c0cd0.js"><link rel="prefetch" href="/assets/js/135.947188f5.js"><link rel="prefetch" href="/assets/js/136.addd988e.js"><link rel="prefetch" href="/assets/js/137.7a352119.js"><link rel="prefetch" href="/assets/js/138.2d1321c7.js"><link rel="prefetch" href="/assets/js/139.06ef06ab.js"><link rel="prefetch" href="/assets/js/14.478ed167.js"><link rel="prefetch" href="/assets/js/140.5503fc0b.js"><link rel="prefetch" href="/assets/js/141.f89ecf1d.js"><link rel="prefetch" href="/assets/js/142.0cb8131f.js"><link rel="prefetch" href="/assets/js/143.a034b1cb.js"><link rel="prefetch" href="/assets/js/144.6a9b9c83.js"><link rel="prefetch" href="/assets/js/145.de717332.js"><link rel="prefetch" href="/assets/js/146.d6517e1b.js"><link rel="prefetch" href="/assets/js/147.f6189ebc.js"><link rel="prefetch" href="/assets/js/148.96e70de4.js"><link rel="prefetch" href="/assets/js/149.20cdad9c.js"><link rel="prefetch" href="/assets/js/15.83a1a568.js"><link rel="prefetch" href="/assets/js/150.2624928f.js"><link rel="prefetch" href="/assets/js/151.1fc1fe34.js"><link rel="prefetch" href="/assets/js/152.924fe290.js"><link rel="prefetch" href="/assets/js/153.ba9c80de.js"><link rel="prefetch" href="/assets/js/154.f21fa3da.js"><link rel="prefetch" href="/assets/js/155.57fb6cad.js"><link rel="prefetch" href="/assets/js/16.f27bc1db.js"><link rel="prefetch" href="/assets/js/17.36b59001.js"><link rel="prefetch" href="/assets/js/18.d4f516b8.js"><link rel="prefetch" href="/assets/js/19.0f7527b6.js"><link rel="prefetch" href="/assets/js/20.d1fa983b.js"><link rel="prefetch" href="/assets/js/21.2ae3001e.js"><link rel="prefetch" href="/assets/js/22.f04958ae.js"><link rel="prefetch" href="/assets/js/23.5037fddd.js"><link rel="prefetch" href="/assets/js/24.9c42f320.js"><link rel="prefetch" href="/assets/js/25.26d26de9.js"><link rel="prefetch" href="/assets/js/26.cddeeaad.js"><link rel="prefetch" href="/assets/js/27.bbba3e2f.js"><link rel="prefetch" href="/assets/js/28.ef90279a.js"><link rel="prefetch" href="/assets/js/29.70a2475a.js"><link rel="prefetch" href="/assets/js/3.4daa0608.js"><link rel="prefetch" href="/assets/js/30.7666f34e.js"><link rel="prefetch" href="/assets/js/31.efc60d8c.js"><link rel="prefetch" href="/assets/js/32.64a58977.js"><link rel="prefetch" href="/assets/js/33.a41713f1.js"><link rel="prefetch" href="/assets/js/34.be0e64e5.js"><link rel="prefetch" href="/assets/js/35.6b33036a.js"><link rel="prefetch" href="/assets/js/36.128eaaf1.js"><link rel="prefetch" href="/assets/js/37.5568059e.js"><link rel="prefetch" href="/assets/js/38.e4485167.js"><link rel="prefetch" href="/assets/js/39.6ebd705e.js"><link rel="prefetch" href="/assets/js/4.ddc49d05.js"><link rel="prefetch" href="/assets/js/40.ede9c7e9.js"><link rel="prefetch" href="/assets/js/41.69e516b0.js"><link rel="prefetch" href="/assets/js/42.8349c9c9.js"><link rel="prefetch" href="/assets/js/43.507024ed.js"><link rel="prefetch" href="/assets/js/44.d1d6c6c0.js"><link rel="prefetch" href="/assets/js/45.422da63a.js"><link rel="prefetch" href="/assets/js/46.44b66b97.js"><link rel="prefetch" href="/assets/js/47.6f5329d1.js"><link rel="prefetch" href="/assets/js/48.9adef1d7.js"><link rel="prefetch" href="/assets/js/49.62cfbb5c.js"><link rel="prefetch" href="/assets/js/5.17cd0efc.js"><link rel="prefetch" href="/assets/js/50.b8c30541.js"><link rel="prefetch" href="/assets/js/52.bef84103.js"><link rel="prefetch" href="/assets/js/53.7efd9a1c.js"><link rel="prefetch" href="/assets/js/54.af5931ed.js"><link rel="prefetch" href="/assets/js/55.42aa5b5d.js"><link rel="prefetch" href="/assets/js/56.e3f332eb.js"><link rel="prefetch" href="/assets/js/57.8ba7fa52.js"><link rel="prefetch" href="/assets/js/58.e2024a72.js"><link rel="prefetch" href="/assets/js/59.6e14d0fc.js"><link rel="prefetch" href="/assets/js/6.4693f4d7.js"><link rel="prefetch" href="/assets/js/60.885c6efa.js"><link rel="prefetch" href="/assets/js/61.c23d7368.js"><link rel="prefetch" href="/assets/js/62.4e4a7461.js"><link rel="prefetch" href="/assets/js/63.bade121f.js"><link rel="prefetch" href="/assets/js/64.4f85426d.js"><link rel="prefetch" href="/assets/js/65.516f1405.js"><link rel="prefetch" href="/assets/js/66.0515ce6b.js"><link rel="prefetch" href="/assets/js/67.8b9ceaaf.js"><link rel="prefetch" href="/assets/js/68.ec8bd2a1.js"><link rel="prefetch" href="/assets/js/69.49eb2fea.js"><link rel="prefetch" href="/assets/js/7.28c424b4.js"><link rel="prefetch" href="/assets/js/70.bbff6155.js"><link rel="prefetch" href="/assets/js/71.0b90f967.js"><link rel="prefetch" href="/assets/js/72.f57db829.js"><link rel="prefetch" href="/assets/js/73.8288ef39.js"><link rel="prefetch" href="/assets/js/74.1cafaa27.js"><link rel="prefetch" href="/assets/js/75.ccc521b5.js"><link rel="prefetch" href="/assets/js/76.c6845446.js"><link rel="prefetch" href="/assets/js/77.3b9a41a9.js"><link rel="prefetch" href="/assets/js/78.74b30503.js"><link rel="prefetch" href="/assets/js/79.68e58b3e.js"><link rel="prefetch" href="/assets/js/8.957badf2.js"><link rel="prefetch" href="/assets/js/80.cf816521.js"><link rel="prefetch" href="/assets/js/81.1da53f21.js"><link rel="prefetch" href="/assets/js/82.caf77f61.js"><link rel="prefetch" href="/assets/js/83.6c7a3867.js"><link rel="prefetch" href="/assets/js/84.e88d8cae.js"><link rel="prefetch" href="/assets/js/85.7214f9ac.js"><link rel="prefetch" href="/assets/js/86.09fbcb34.js"><link rel="prefetch" href="/assets/js/87.0506a3f0.js"><link rel="prefetch" href="/assets/js/88.649a2a7a.js"><link rel="prefetch" href="/assets/js/89.a36c6c61.js"><link rel="prefetch" href="/assets/js/90.5a8dba65.js"><link rel="prefetch" href="/assets/js/91.3abaaf29.js"><link rel="prefetch" href="/assets/js/92.4b818a46.js"><link rel="prefetch" href="/assets/js/93.31ba6c77.js"><link rel="prefetch" href="/assets/js/94.e5825dbd.js"><link rel="prefetch" href="/assets/js/95.83909671.js"><link rel="prefetch" href="/assets/js/96.dabe6f54.js"><link rel="prefetch" href="/assets/js/97.f6c64485.js"><link rel="prefetch" href="/assets/js/98.6e30dfb9.js"><link rel="prefetch" href="/assets/js/99.60f5754b.js"><link rel="prefetch" href="/assets/js/vendors~docsearch.0053ac3f.js">
+    <link rel="stylesheet" href="/assets/css/0.styles.555ca2ff.css">
+  </head>
+  <body>
+    <div id="app" data-server-rendered="true"><div class="theme-container"><header class="navbar"><div class="sidebar-button"><svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" viewBox="0 0 448 512" class="icon"><path fill="currentColor" d="M436 124H12c-6.627 0-12-5.373-12-12V80c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12zm0 160H12c-6.627 0-12-5.373-12-12v-32c0-6.627 5.373-12 12-12h424c6.627 0 12 5.373 12 12v32c0 6.627-5.373 12-12 12z"></path></svg></div> <a href="https://www.minew.com/" target="_blank" class="home-link"><img src="/header-logo.png" alt="SDK &amp; API" class="logo"> <span class="site-name can-hide"></span></a> <a href="/" aria-label="Docs Home" title="Docs Home" class="docs-home"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"></path></svg> <span>Docs Home</span></a> <div class="links"><div class="search-box"><input aria-label="Search" autocomplete="off" spellcheck="false" value=""> <!----></div> <nav class="nav-links can-hide"><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="iOS" class="dropdown-title"><span class="title">iOS</span> <span class="arrow down"></span></button> <button type="button" aria-label="iOS" class="mobile-dropdown-title"><span class="title">iOS</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><h4>
+          Sensor Kits
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewSensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTSensorV3Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  Minew SensorV3Kit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MTIndustrial SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_Radar_Development_Kit_Guide.html" class="nav-link">
+  Radar SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_mst03_Software_Development_Kit_Guide.html" class="nav-link">
+  MST03 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTSensorKit_S4_Software_Development_Kit_Guide.html" class="nav-link">
+  S4 V3 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_pt100_Software_Development_Kit_Guide.html" class="nav-link">
+  MST01_PT100 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_MTB02_Development_Kit_Guide.html" class="nav-link">
+  MTB02 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_MTB06_Development_Kit_Guide.html" class="nav-link">
+  MTB06 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_MTB11_Development_Kit_Guide.html" class="nav-link">
+  MTB11 SensorKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Beacon &amp; Configuration
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_BeaconPlus_Software_Development_Kit_Guide.html" class="nav-link">
+  BeaconSET Plus
+</a></li><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_BeaconAdmin_Software_Development_Kit_Guide.html" class="nav-link">
+  MiniBeaconAdmin
+</a></li><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_MinewModuleKit_Software_Development_Kit_Guide.html" class="nav-link">
+  ModuleKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_GatewayConfig_Develop_Kit_EN.html" class="nav-link">
+  GatewayConfigKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Tracker &amp; Tools
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/tracker/iOS_MinewTrackerKit_Software_Development_Kit_Guide.html" class="nav-link">
+  TrackerKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/tracker/iOS_MinewToolsKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewToolsKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Asset &amp; Repeater
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/asset/iOS_MTIndustrialSensorKit_Repeater_Development_Kit_Guide.html" class="nav-link">
+  AssetRepeater Kit
+</a></li><li class="dropdown-subitem"><a href="/iOS/asset/iOS_MTIndustrialSensorKit_mbt02_Development_Kit_Guide.html" class="nav-link">
+  Connectable Asset Tag
+</a></li></ul></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Android" class="dropdown-title"><span class="title">Android</span> <span class="arrow down"></span></button> <button type="button" aria-label="Android" class="mobile-dropdown-title"><span class="title">Android</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><h4>
+          Sensor Kits
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewSensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_Software_Development_Kit_Guide.html" class="nav-link">
+  Minew SensorV3Kit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTIndustrialSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MTIndustrial SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_RadarSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  Radar SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_Mst03_Software_Development_Kit_Guide.html" class="nav-link">
+  MST03 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_S4_Software_Development_Kit_Guide.html" class="nav-link">
+  S4 V3 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_Mst01_PT100_Software_Development_Kit_Guide.html" class="nav-link">
+  MST01_PT100 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTB02_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB02 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTB06_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB06 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTB11_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB11 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_Minew_MSG01_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MSG01 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_Minew_MTB13_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB13 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/Android_Minew_MST01_LoRaWAN_NanoLink_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MST01-LoRaWAN-NanoLink SensorKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Beacon &amp; Configuration
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/beacon/Android_BeaconPlus_Software_Development_Kit_Guide.html" class="nav-link">
+  BeaconSET Plus
+</a></li><li class="dropdown-subitem"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html" aria-current="page" class="nav-link router-link-exact-active router-link-active">
+  MiniBeaconAdmin
+</a></li><li class="dropdown-subitem"><a href="/Android/beacon/Android_MinewModuleKit_Software_Development_Kit_Guide.html" class="nav-link">
+  ModuleKit
+</a></li><li class="dropdown-subitem"><a href="/Android/beacon/Android_GatewayConfig_Develop_Kit_EN.html" class="nav-link">
+  GatewayConfigKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Tracker &amp; Tools
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/tracker/Android_MinewTrackerKit_Software_Development_Kit_Guide.html" class="nav-link">
+  TrackerKit
+</a></li><li class="dropdown-subitem"><a href="/Android/tracker/Android_MinewToolsKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewToolsKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Asset &amp; Repeater
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/asset/Android_MinewSensorKit_v3_Mbt02_version2_Software_Development_Kit_Guide.html" class="nav-link">
+  AssetRepeater Kit
+</a></li><li class="dropdown-subitem"><a href="/Android/asset/Android_MinewSensorKit_v3_Mwc01_Software_Development_Kit_Guide.html" class="nav-link">
+  Badge Bluetooth® Repeater
+</a></li><li class="dropdown-subitem"><a href="/Android/asset/Android_MinewSensorKit_v3_Mbt02_Connectable_Asset_Tag_Software_Development_Kit_Guide.html" class="nav-link">
+  Connectable Asset Tag
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Sensor &amp; LBS Devices
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/devices/Android_MinewSensorKit_v3_Msd01_Software_Development_Kit_Guide.html" class="nav-link">
+  ToF Distance Sensor (MSD01)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_MinewMWC03Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  BLE LTE Location Badge (MWC03)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWB02_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  Wearable SOS Button (MWB02)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWC05_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  Safety Location Smart Badge (MWC05)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWC07_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MWC07 Kit
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWB02_LoRaWAN_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  LoRaWAN® Panic Button (MWB02)
+</a></li></ul></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Select language" class="dropdown-title"><span class="title">Language</span> <span class="arrow down"></span></button> <button type="button" aria-label="Select language" class="mobile-dropdown-title"><span class="title">Language</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html" aria-current="page" class="nav-link router-link-exact-active router-link-active">
+  English
+</a></li><li class="dropdown-item"><!----> <a href="/zh-CN/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html" class="nav-link">
+  简体中文
+</a></li></ul></div></div> <!----></nav></div></header> <div class="sidebar-mask"></div> <aside class="sidebar"><nav class="nav-links"><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="iOS" class="dropdown-title"><span class="title">iOS</span> <span class="arrow down"></span></button> <button type="button" aria-label="iOS" class="mobile-dropdown-title"><span class="title">iOS</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><h4>
+          Sensor Kits
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewSensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTSensorV3Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  Minew SensorV3Kit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MTIndustrial SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_Radar_Development_Kit_Guide.html" class="nav-link">
+  Radar SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_mst03_Software_Development_Kit_Guide.html" class="nav-link">
+  MST03 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTSensorKit_S4_Software_Development_Kit_Guide.html" class="nav-link">
+  S4 V3 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_pt100_Software_Development_Kit_Guide.html" class="nav-link">
+  MST01_PT100 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_MTB02_Development_Kit_Guide.html" class="nav-link">
+  MTB02 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_MTB06_Development_Kit_Guide.html" class="nav-link">
+  MTB06 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/sensor/iOS_MTIndustrialSensorKit_MTB11_Development_Kit_Guide.html" class="nav-link">
+  MTB11 SensorKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Beacon &amp; Configuration
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_BeaconPlus_Software_Development_Kit_Guide.html" class="nav-link">
+  BeaconSET Plus
+</a></li><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_BeaconAdmin_Software_Development_Kit_Guide.html" class="nav-link">
+  MiniBeaconAdmin
+</a></li><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_MinewModuleKit_Software_Development_Kit_Guide.html" class="nav-link">
+  ModuleKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/beacon/iOS_GatewayConfig_Develop_Kit_EN.html" class="nav-link">
+  GatewayConfigKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Tracker &amp; Tools
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/tracker/iOS_MinewTrackerKit_Software_Development_Kit_Guide.html" class="nav-link">
+  TrackerKit
+</a></li><li class="dropdown-subitem"><a href="/iOS/tracker/iOS_MinewToolsKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewToolsKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Asset &amp; Repeater
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/iOS/asset/iOS_MTIndustrialSensorKit_Repeater_Development_Kit_Guide.html" class="nav-link">
+  AssetRepeater Kit
+</a></li><li class="dropdown-subitem"><a href="/iOS/asset/iOS_MTIndustrialSensorKit_mbt02_Development_Kit_Guide.html" class="nav-link">
+  Connectable Asset Tag
+</a></li></ul></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Android" class="dropdown-title"><span class="title">Android</span> <span class="arrow down"></span></button> <button type="button" aria-label="Android" class="mobile-dropdown-title"><span class="title">Android</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><h4>
+          Sensor Kits
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewSensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_Software_Development_Kit_Guide.html" class="nav-link">
+  Minew SensorV3Kit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTIndustrialSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MTIndustrial SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_RadarSensorKit_Software_Development_Kit_Guide.html" class="nav-link">
+  Radar SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_Mst03_Software_Development_Kit_Guide.html" class="nav-link">
+  MST03 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_S4_Software_Development_Kit_Guide.html" class="nav-link">
+  S4 V3 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_Mst01_PT100_Software_Development_Kit_Guide.html" class="nav-link">
+  MST01_PT100 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTB02_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB02 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTB06_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB06 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_MinewSensorKit_v3_MTB11_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB11 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_Minew_MSG01_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MSG01 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/sensor/Android_Minew_MTB13_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MTB13 SensorKit
+</a></li><li class="dropdown-subitem"><a href="/Android/Android_Minew_MST01_LoRaWAN_NanoLink_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MST01-LoRaWAN-NanoLink SensorKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Beacon &amp; Configuration
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/beacon/Android_BeaconPlus_Software_Development_Kit_Guide.html" class="nav-link">
+  BeaconSET Plus
+</a></li><li class="dropdown-subitem"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html" aria-current="page" class="nav-link router-link-exact-active router-link-active">
+  MiniBeaconAdmin
+</a></li><li class="dropdown-subitem"><a href="/Android/beacon/Android_MinewModuleKit_Software_Development_Kit_Guide.html" class="nav-link">
+  ModuleKit
+</a></li><li class="dropdown-subitem"><a href="/Android/beacon/Android_GatewayConfig_Develop_Kit_EN.html" class="nav-link">
+  GatewayConfigKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Tracker &amp; Tools
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/tracker/Android_MinewTrackerKit_Software_Development_Kit_Guide.html" class="nav-link">
+  TrackerKit
+</a></li><li class="dropdown-subitem"><a href="/Android/tracker/Android_MinewToolsKit_Software_Development_Kit_Guide.html" class="nav-link">
+  MinewToolsKit
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Asset &amp; Repeater
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/asset/Android_MinewSensorKit_v3_Mbt02_version2_Software_Development_Kit_Guide.html" class="nav-link">
+  AssetRepeater Kit
+</a></li><li class="dropdown-subitem"><a href="/Android/asset/Android_MinewSensorKit_v3_Mwc01_Software_Development_Kit_Guide.html" class="nav-link">
+  Badge Bluetooth® Repeater
+</a></li><li class="dropdown-subitem"><a href="/Android/asset/Android_MinewSensorKit_v3_Mbt02_Connectable_Asset_Tag_Software_Development_Kit_Guide.html" class="nav-link">
+  Connectable Asset Tag
+</a></li></ul></li><li class="dropdown-item"><h4>
+          Sensor &amp; LBS Devices
+        </h4> <ul class="dropdown-subitem-wrapper"><li class="dropdown-subitem"><a href="/Android/devices/Android_MinewSensorKit_v3_Msd01_Software_Development_Kit_Guide.html" class="nav-link">
+  ToF Distance Sensor (MSD01)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_MinewMWC03Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  BLE LTE Location Badge (MWC03)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWB02_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  Wearable SOS Button (MWB02)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWC05_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  Safety Location Smart Badge (MWC05)
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWC07_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  MWC07 Kit
+</a></li><li class="dropdown-subitem"><a href="/Android/devices/Android_Minew_MWB02_LoRaWAN_Kit_Software_Development_Kit_Guide.html" class="nav-link">
+  LoRaWAN® Panic Button (MWB02)
+</a></li></ul></li></ul></div></div><div class="nav-item"><div class="dropdown-wrapper"><button type="button" aria-label="Select language" class="dropdown-title"><span class="title">Language</span> <span class="arrow down"></span></button> <button type="button" aria-label="Select language" class="mobile-dropdown-title"><span class="title">Language</span> <span class="arrow right"></span></button> <ul class="nav-dropdown" style="display:none;"><li class="dropdown-item"><!----> <a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html" aria-current="page" class="nav-link router-link-exact-active router-link-active">
+  English
+</a></li><li class="dropdown-item"><!----> <a href="/zh-CN/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html" class="nav-link">
+  简体中文
+</a></li></ul></div></div> <!----></nav>  <ul class="sidebar-links"><li><section class="sidebar-group depth-0"><p class="sidebar-heading open"><span>MinewBeaconAdmin Android Software Development Kit Guide</span> <!----></p> <ul class="sidebar-links sidebar-group-items"><li><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#import-to-project" class="sidebar-link">Import to project</a><ul class="sidebar-sub-headers"></ul></li><li><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#class-overview" class="sidebar-link">Class Overview</a><ul class="sidebar-sub-headers"><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#minewbeaconmanager" class="sidebar-link">MinewBeaconManager</a></li><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#minewbeacon" class="sidebar-link">MinewBeacon</a></li><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#minewbeaconconnection" class="sidebar-link">MinewBeaconConnection</a></li><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#minewbeaconsetting" class="sidebar-link">MinewBeaconSetting</a></li></ul></li><li><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#use" class="sidebar-link">Use</a><ul class="sidebar-sub-headers"><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#scanning-devices" class="sidebar-link">Scanning Devices</a></li><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#connection" class="sidebar-link">Connection</a></li><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#settings" class="sidebar-link">Settings</a></li><li class="sidebar-sub-header"><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#device-shutdown-function" class="sidebar-link">Device shutdown function</a></li></ul></li><li><a href="/Android/beacon/Android_BeaconAdmin_Software_Development_Kit_Guide.html#revision-history" class="sidebar-link">Revision History</a><ul class="sidebar-sub-headers"></ul></li></ul></section></li></ul> </aside> <main class="page"> <div class="theme-default-content content__default"><h1 id="minewbeaconadmin-android-software-development-kit-guide"><a href="#minewbeaconadmin-android-software-development-kit-guide" class="header-anchor">#</a> MinewBeaconAdmin Android Software Development Kit Guide</h1> <p><a href="#revision-history">Revision History</a></p> <h2 id="import-to-project"><a href="#import-to-project" class="header-anchor">#</a> Import to project</h2> <p>Android Studio Settings:</p> <p>targetSdkVersion Version choose 33</p> <p>Place the minewBeaconScan.jar into the libs folder, and then in the current project under the build.gradle file configuration items in the dependencies new content, as follows compile files ('libs / minewBeaconScan.jar').</p> <p>Eclipse Configuration</p> <p>targetSdkVersion: Choose version 33 Place the minewBeaconAdmin.jar file into the 'libs' folder. Right-click on the project, select 'Java Build Path,' and add a dependency on minewDevice in the 'Library' section.</p> <p>For targetSdkVersion greater than or equal to 23, you need to dynamically request permissions:</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>&lt;uses-permission android:name=&quot;android.permission.ACCESS_COARSE_LOCATION&quot;/&gt;
+&lt;uses-permission android:name=&quot;android.permission.ACCESS_FINE_LOCATION&quot;/&gt;
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br></div></div><p>Required permissions for the current SDK:</p> <div class="language- extra-class"><pre><code>&lt;uses-permission android:name=&quot;android.permission.BLUETOOTH&quot;/&gt;
+&lt;uses-permission android:name=&quot;android.permission.BLUETOOTH_ADMIN&quot;/&gt;
+</code></pre></div><p>For targetSdkVersion: Choose version 33</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>    &lt;uses-permission android:name=&quot;android.permission.BLUETOOTH&quot;
+        android:maxSdkVersion=&quot;30&quot; /&gt;
+    &lt;uses-permission android:name=&quot;android.permission.BLUETOOTH_ADMIN&quot;
+        android:maxSdkVersion=&quot;30&quot; /&gt;
+    &lt;uses-permission android:name=&quot;android.permission.BLUETOOTH_SCAN&quot;
+        tools:targetApi=&quot;s&quot; /&gt;
+    &lt;uses-permission android:name=&quot;android.permission.BLUETOOTH_CONNECT&quot; /&gt;
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br></div></div><p>Add service and receiver as follows:</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>&lt;service android:name=&quot;com.minew.beaconset.ConnectService&quot;/&gt;
+
+&lt;receiver android:name=&quot;com.minew.beaconset.BluetoothChangedReceiver&quot;
+    android:exported=&quot;false&quot;&gt;
+    &lt;intent-filter&gt;
+        &lt;action android:name=&quot;android.bluetooth.adapter.action.STATE_CHANGED&quot; /&gt;
+    &lt;/intent-filter&gt;
+&lt;/receiver&gt;
+
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br></div></div><p>For targetSdkVersion: Choose version 33
+You must grant Bluetooth-related permissions to call Bluetooth-related APIs; otherwise, you will encounter errors. Change the receiver from a static broadcast to a dynamic broadcast, and call the registerBleChangeBroadcast() method in the corresponding logical code.</p> <p>Add the following dependencies to your Android Studio's build.gradle file:</p> <div class="language- line-numbers-mode"><pre class="language-text"><code>dependencies {
+    implementation 'org.greenrobot:eventbus:3.0.0'
+    implementation 'com.google.code.gson:gson:2.2.4'
+    implementation files('libs/minewBeaconAdmin.jar')
+}
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br></div></div><p>You can use this SDK to configure parameters such as UUID, major, minor, etc., for nearby beacons. Four classes are used for this purpose.</p> <h2 id="class-overview"><a href="#class-overview" class="header-anchor">#</a> Class Overview</h2> <h3 id="minewbeaconmanager"><a href="#minewbeaconmanager" class="header-anchor">#</a> MinewBeaconManager</h3> <p>A management class for scanning devices:</p> <p>Functions:</p> <ol><li><p>Start/stop scanning</p></li> <li><p>Get devices in the current scanning range/get all scanned devices</p></li> <li><p>Get the current Bluetooth state</p></li> <li><p>Listen for device entry/exit status (delegate callbacks)</p></li> <li><p>Update data of scanned devices (delegate callbacks)</p></li> <li><p>Listen for Bluetooth state changes (delegate callbacks)</p></li> <li><p>Start/stop connection service</p></li></ol> <h3 id="minewbeacon"><a href="#minewbeacon" class="header-anchor">#</a> MinewBeacon</h3> <p>A data model class for scanned devices. All properties of this class are read-only, and the underlying data for each device will be periodically updated (if it hasn't left the scanning range).</p> <p>Functions:</p> <ol><li>Export device data as a JSON string</li> <li>Support importing JSON strings</li></ol> <h3 id="minewbeaconconnection"><a href="#minewbeaconconnection" class="header-anchor">#</a> MinewBeaconConnection</h3> <p>A maintenance class for connection status and data updates between devices and Android devices. Each instance of this class corresponds to a MinewBeacon and MinewBeaconSetting instance when connected.</p> <p>Functions:</p> <ol><li>Connect/disconnect from a device</li> <li>Update changes to the &quot;MinewBeaconSetting&quot; property to the device (callback method returns whether the update was successful)</li></ol> <h3 id="minewbeaconsetting"><a href="#minewbeaconsetting" class="header-anchor">#</a> MinewBeaconSetting</h3> <p>A data model for device data after connecting. This class can only be obtained after a successful connection is initiated through the Connection instance. Some properties can be modified, and modifications will be temporarily cached. Only changes successfully updated to the device through the Connection instance will take effect.</p> <p>Functions:</p> <ol><li>Export data as a JSON string</li> <li>Import JSON strings</li></ol> <h2 id="use"><a href="#use" class="header-anchor">#</a> Use</h2> <h3 id="scanning-devices"><a href="#scanning-devices" class="header-anchor">#</a> Scanning Devices</h3> <p>Use the MinewBeaconManager management class to initiate scanning. The SDK will generate MinewBeacon instances for devices found during scanning.</p> <div class="language-java line-numbers-mode"><pre class="language-java"><code><span class="token comment">// 1. Get an instance of MinewBeaconManager and set a delegate object</span>
+<span class="token class-name">MinewBeaconManager</span> mMinewBeaconManager <span class="token operator">=</span> <span class="token class-name">MinewBeaconManager</span><span class="token punctuation">.</span><span class="token function">getInstance</span><span class="token punctuation">(</span><span class="token keyword">this</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token comment">// Set up callback listener</span>
+mMinewBeaconManager<span class="token punctuation">.</span><span class="token function">setMinewbeaconManagerListener</span><span class="token punctuation">(</span><span class="token keyword">new</span> <span class="token class-name">MinewBeaconManagerListener</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span><span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 2. Start the connection service</span>
+mMinewBeaconManager<span class="token punctuation">.</span><span class="token function">startService</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 3. Initiate scanning</span>
+mMinewBeaconManager<span class="token punctuation">.</span><span class="token function">startScan</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token class-name">MinewBeaconManagerListener</span> <span class="token class-name">Interface</span> <span class="token class-name">Description</span><span class="token operator">:</span>
+<span class="token comment">// Bluetooth states: On, Off, Unknown</span>
+<span class="token comment">// It only works when Bluetooth is in the &quot;On&quot; state.</span>
+<span class="token operator">-</span> <span class="token keyword">void</span> <span class="token function">onUpdateBluetoothState</span><span class="token punctuation">(</span><span class="token class-name">BluetoothState</span> state<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Listen for devices within range (appeared within 10 seconds).</span>
+<span class="token operator">-</span> <span class="token keyword">void</span> <span class="token function">onRangeBeacons</span><span class="token punctuation">(</span><span class="token class-name">List</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MinewBeacon</span><span class="token punctuation">&gt;</span></span> beacons<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Listen for disappearing devices (disappeared after 10 seconds).</span>
+<span class="token operator">-</span> <span class="token keyword">void</span> <span class="token function">onDisappearBeacons</span><span class="token punctuation">(</span><span class="token class-name">List</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MinewBeacon</span><span class="token punctuation">&gt;</span></span> beacons<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// Listen for newly discovered devices.</span>
+<span class="token operator">-</span> <span class="token keyword">void</span> <span class="token function">onAppearBeacons</span><span class="token punctuation">(</span><span class="token class-name">List</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MinewBeacon</span><span class="token punctuation">&gt;</span></span> beacons<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">/* Other methods of MinewBeaconManager */</span>
+<span class="token comment">// Actively retrieve all scanned devices.</span>
+<span class="token operator">-</span> <span class="token class-name">List</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MinewBeacon</span><span class="token punctuation">&gt;</span></span> <span class="token function">getScannedBeacons</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+
+<span class="token comment">// Actively retrieve devices within range.</span>
+<span class="token operator">-</span> <span class="token class-name">List</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MinewBeacon</span><span class="token punctuation">&gt;</span></span> <span class="token function">getInRangeBeacons</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+
+<span class="token comment">// Actively retrieve newly discovered devices.</span>
+<span class="token operator">-</span> <span class="token class-name">List</span><span class="token generics"><span class="token punctuation">&lt;</span><span class="token class-name">MinewBeacon</span><span class="token punctuation">&gt;</span></span> <span class="token function">getNewMinewBeaconList</span><span class="token punctuation">(</span><span class="token punctuation">)</span>
+
+<span class="token comment">// Set the interval time for the onRangeBeacons callback in milliseconds, default is 1000 milliseconds, minimum is 100 milliseconds.</span>
+mMinewBeaconManager<span class="token punctuation">.</span><span class="token function">setRangeInterval</span><span class="token punctuation">(</span><span class="token number">1000</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br><span class="line-number">21</span><br><span class="line-number">22</span><br><span class="line-number">23</span><br><span class="line-number">24</span><br><span class="line-number">25</span><br><span class="line-number">26</span><br><span class="line-number">27</span><br><span class="line-number">28</span><br><span class="line-number">29</span><br><span class="line-number">30</span><br><span class="line-number">31</span><br><span class="line-number">32</span><br><span class="line-number">33</span><br><span class="line-number">34</span><br><span class="line-number">35</span><br><span class="line-number">36</span><br><span class="line-number">37</span><br><span class="line-number">38</span><br></div></div><h3 id="connection"><a href="#connection" class="header-anchor">#</a> Connection</h3> <p>If you want to connect to the device, you need to use the  MinewBeacon instance to generate a MinewBeaconConnection instance, through Connection to manage the connection / disconnect / update data.</p> <div class="language-java line-numbers-mode"><pre class="language-java"><code><span class="token comment">// 1. Use a MinewBeacon instance to generate a Connection instance and set a callback monitor</span>
+<span class="token class-name">MinewBeaconConnection</span> minewBeaconConnection <span class="token operator">=</span> <span class="token keyword">new</span> <span class="token class-name">MinewBeaconConnection</span><span class="token punctuation">(</span>context<span class="token punctuation">,</span> minewBeacon<span class="token punctuation">)</span><span class="token punctuation">;</span>
+minewBeaconConnection<span class="token punctuation">.</span><span class="token function">setMinewBeaconConnectionListener</span><span class="token punctuation">(</span>minewBeaconConnectionListener<span class="token punctuation">)</span><span class="token punctuation">;</span>
+               
+<span class="token comment">// 2. connect to device</span>
+ minewBeaconConnection<span class="token punctuation">.</span><span class="token function">connect</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 3.connection state</span>
+<span class="token operator">-</span> <span class="token keyword">void</span> <span class="token function">onChangeState</span><span class="token punctuation">(</span><span class="token class-name">MinewBeaconConnection</span> connection<span class="token punctuation">,</span> <span class="token class-name">ConnectionState</span> state<span class="token punctuation">)</span><span class="token punctuation">;</span>
+<span class="token punctuation">{</span>
+  <span class="token comment">//  When the connection is successful, the MinewBeaconSetting property of the connection instance is no longer empty, and the MinewBeaconSetting instance is the data obtained from the device</span>
+  <span class="token keyword">switch</span> <span class="token punctuation">(</span>state<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                <span class="token keyword">case</span> <span class="token class-name">BeaconStatus_Connected</span><span class="token operator">:</span>
+                   minewBeaconConnection<span class="token punctuation">.</span>setting<span class="token punctuation">.</span><span class="token function">getMajor</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+                    <span class="token keyword">break</span><span class="token punctuation">;</span>
+                <span class="token keyword">case</span> <span class="token class-name">BeaconStatus_ConnectFailed</span><span class="token operator">:</span>
+                <span class="token keyword">case</span> <span class="token class-name">BeaconStatus_Disconnect</span><span class="token operator">:</span>
+                    <span class="token keyword">break</span><span class="token punctuation">;</span>
+            <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br></div></div><h3 id="settings"><a href="#settings" class="header-anchor">#</a> Settings</h3> <p>When the state of the connection is connected, you can modify all the non-read attributes whose attributes are set. You can update to the Beacon device by simply executing method. You can know if the update has been successfully by callback method.</p> <div class="language-java line-numbers-mode"><pre class="language-java"><code><span class="token comment">// 1.modify the setting attribute of connection</span>
+<span class="token class-name">MinewbeaconSetting</span> mMinewBeaconSetting <span class="token operator">=</span> minewBeaconConnection<span class="token punctuation">.</span>setting<span class="token punctuation">;</span>
+mMinewBeaconSetting<span class="token punctuation">.</span><span class="token function">setUuid</span><span class="token punctuation">(</span><span class="token string">&quot;FDA50693A4E24FB1AFCFC6EB07647825&quot;</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">/*.....*/</span>
+
+<span class="token comment">// 2.Update changes to the device</span>
+<span class="token comment">// It should be noted that the parameters here are the current restart password for the Beacon device;</span>
+<span class="token comment">// Modify/Add password,it will add password if device has no password, update password if device has a password</span>
+<span class="token comment">// (Warning/Note)!!!: the password string length must be 8, digits or letters,Otherwise, it may cause the device firmware to malfunction</span>
+mMinewBeaconConnection<span class="token punctuation">.</span><span class="token function">writeSetting</span><span class="token punctuation">(</span><span class="token string">&quot;minew123&quot;</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token comment">// 3.Use the callback method to get a successful update to the device</span>
+<span class="token operator">-</span> <span class="token keyword">void</span> <span class="token function">onWriteSettings</span><span class="token punctuation">(</span><span class="token class-name">MinewBeaconConnection</span> connection<span class="token punctuation">,</span> <span class="token keyword">final</span> <span class="token keyword">boolean</span> success<span class="token punctuation">,</span> <span class="token keyword">boolean</span> dissView<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+   <span class="token keyword">if</span> <span class="token punctuation">(</span>success<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+               <span class="token class-name">Toast</span><span class="token punctuation">.</span><span class="token function">makeText</span><span class="token punctuation">(</span><span class="token function">getApplicationContext</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token string">&quot;Success&quot;</span><span class="token punctuation">,</span> <span class="token class-name">Toast</span><span class="token punctuation">.</span><span class="token constant">LENGTH_SHORT</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">show</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+           <span class="token punctuation">}</span> <span class="token keyword">else</span> <span class="token punctuation">{</span>
+              <span class="token class-name">Toast</span><span class="token punctuation">.</span><span class="token function">makeText</span><span class="token punctuation">(</span><span class="token function">getApplicationContext</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">,</span> <span class="token string">&quot;Failed&quot;</span><span class="token punctuation">,</span> <span class="token class-name">Toast</span><span class="token punctuation">.</span><span class="token constant">LENGTH_SHORT</span><span class="token punctuation">)</span><span class="token punctuation">.</span><span class="token function">show</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+                <span class="token punctuation">}</span>
+<span class="token punctuation">}</span>
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br></div></div><h3 id="device-shutdown-function"><a href="#device-shutdown-function" class="header-anchor">#</a> Device shutdown function</h3> <p>Currently only the B6-B001A version of the device has the shutdown function</p> <div class="language-java line-numbers-mode"><pre class="language-java"><code><span class="token comment">// 1.Determine whether the shutdown function is turned off</span>
+<span class="token class-name">MinewBeaconConnection</span> mMinewBeaconConnection <span class="token operator">=</span> <span class="token class-name">MinewBeaconConnection</span><span class="token punctuation">.</span>minewBeaconConnections<span class="token punctuation">.</span><span class="token function">get</span><span class="token punctuation">(</span>mac<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+<span class="token class-name">MinewbeaconSetting</span> mMinewBeaconSetting <span class="token operator">=</span> minewBeaconConnection<span class="token punctuation">.</span>setting<span class="token punctuation">;</span>
+<span class="token keyword">if</span> <span class="token punctuation">(</span>mMinewBeaconSetting<span class="token punctuation">.</span><span class="token function">isPowerOff</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span> <span class="token punctuation">{</span><span class="token comment">//true：true: there is a shutdown function, false: there is no shutdown function</span>
+
+   <span class="token comment">//Shutdown button can be shown here</span>
+   
+<span class="token punctuation">}</span>
+
+<span class="token comment">// 2. addListener</span>
+mMinewBeaconConnection<span class="token punctuation">.</span><span class="token function">setMinewBeaconWriteListener</span><span class="token punctuation">(</span><span class="token keyword">new</span> <span class="token class-name">MinewBeaconWriteListener</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+            <span class="token annotation punctuation">@Override</span>
+            <span class="token keyword">public</span> <span class="token keyword">void</span> <span class="token function">onPowerOff</span><span class="token punctuation">(</span><span class="token keyword">final</span> <span class="token keyword">boolean</span> success<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                <span class="token keyword">try</span> <span class="token punctuation">{</span>
+                    <span class="token function">runOnUiThread</span><span class="token punctuation">(</span><span class="token keyword">new</span> <span class="token class-name">Runnable</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                        <span class="token annotation punctuation">@Override</span>
+                        <span class="token keyword">public</span> <span class="token keyword">void</span> <span class="token function">run</span><span class="token punctuation">(</span><span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                            <span class="token keyword">if</span> <span class="token punctuation">(</span>success<span class="token punctuation">)</span> <span class="token punctuation">{</span>
+                                <span class="token comment">// When success device will not callback here , because The device has been turned off</span>
+				<span class="token comment">// You can refer to the code in the example on how to override the finish method</span>
+                            <span class="token punctuation">}</span><span class="token keyword">else</span> <span class="token punctuation">{</span>
+                                <span class="token class-name">Log</span><span class="token punctuation">.</span><span class="token function">e</span><span class="token punctuation">(</span><span class="token string">&quot;tag&quot;</span><span class="token punctuation">,</span> <span class="token string">&quot;DetilActivity &quot;</span> <span class="token operator">+</span> <span class="token string">&quot;onPowerOff fail&quot;</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+                            <span class="token punctuation">}</span>
+                        <span class="token punctuation">}</span>
+                    <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+                <span class="token punctuation">}</span><span class="token keyword">catch</span> <span class="token punctuation">(</span><span class="token class-name">Exception</span> e<span class="token punctuation">)</span><span class="token punctuation">{</span>
+                    <span class="token class-name">Log</span><span class="token punctuation">.</span><span class="token function">e</span><span class="token punctuation">(</span><span class="token string">&quot;tag&quot;</span><span class="token punctuation">,</span> e<span class="token punctuation">.</span><span class="token function">getMessage</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+                <span class="token punctuation">}</span>
+            <span class="token punctuation">}</span>
+        <span class="token punctuation">}</span><span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+
+<span class="token comment">// 3. Send shutdown command,you must send device password</span>
+<span class="token comment">// It should be noted that the parameters here are the current restart password for the Beacon device;</span>
+mMinewBeaconConnection<span class="token punctuation">.</span><span class="token function">writePowerOffByAuth</span><span class="token punctuation">(</span>password<span class="token punctuation">)</span><span class="token punctuation">;</span>
+
+</code></pre> <div class="line-numbers-wrapper"><span class="line-number">1</span><br><span class="line-number">2</span><br><span class="line-number">3</span><br><span class="line-number">4</span><br><span class="line-number">5</span><br><span class="line-number">6</span><br><span class="line-number">7</span><br><span class="line-number">8</span><br><span class="line-number">9</span><br><span class="line-number">10</span><br><span class="line-number">11</span><br><span class="line-number">12</span><br><span class="line-number">13</span><br><span class="line-number">14</span><br><span class="line-number">15</span><br><span class="line-number">16</span><br><span class="line-number">17</span><br><span class="line-number">18</span><br><span class="line-number">19</span><br><span class="line-number">20</span><br><span class="line-number">21</span><br><span class="line-number">22</span><br><span class="line-number">23</span><br><span class="line-number">24</span><br><span class="line-number">25</span><br><span class="line-number">26</span><br><span class="line-number">27</span><br><span class="line-number">28</span><br><span class="line-number">29</span><br><span class="line-number">30</span><br><span class="line-number">31</span><br><span class="line-number">32</span><br><span class="line-number">33</span><br><span class="line-number">34</span><br><span class="line-number">35</span><br><span class="line-number">36</span><br><span class="line-number">37</span><br></div></div><p>More details ,refer to demo code.</p> <h2 id="revision-history"><a href="#revision-history" class="header-anchor">#</a> Revision History</h2> <table><thead><tr><th style="text-align:left;">SDK Version</th> <th style="text-align:left;">Date</th> <th style="text-align:left;">Changes</th></tr></thead> <tbody><tr><td style="text-align:left;">—</td> <td style="text-align:left;">2024-10-18</td> <td style="text-align:left;">Added <code>writePowerOffByAuth()</code> for authenticated shutdown and a callback for the shutdown result.</td></tr> <tr><td style="text-align:left;">—</td> <td style="text-align:left;">2023-04-24</td> <td style="text-align:left;">Added support for setting the scan result callback interval.</td></tr> <tr><td style="text-align:left;">—</td> <td style="text-align:left;">2023-02-02</td> <td style="text-align:left;">Added shutdown support for B6-B001A devices.</td></tr> <tr><td style="text-align:left;">—</td> <td style="text-align:left;">2022-04-20</td> <td style="text-align:left;">Added Beacon Info frame support, improved filtering of unrelated devices, and fixed several issues.</td></tr> <tr><td style="text-align:left;">—</td> <td style="text-align:left;">2018-11-20</td> <td style="text-align:left;">Fixed a scanning issue.</td></tr></tbody></table></div> <footer class="page-edit"><!----> <div class="last-updated"><span class="prefix">Last Updated::</span> <span class="time">12/11/2026, 5:50:50 PM</span></div></footer> <!----> </main></div><div class="global-ui"></div></div>
+    <script src="/assets/js/app.0263c288.js" defer></script><script src="/assets/js/2.31f2ce87.js" defer></script><script src="/assets/js/1.a9521bca.js" defer></script><script src="/assets/js/51.b4ae9067.js" defer></script>
+  </body>
+</html>
